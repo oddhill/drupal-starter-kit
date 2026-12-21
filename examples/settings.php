@@ -8,12 +8,6 @@
 use Symfony\Component\ErrorHandler\Debug;
 
 /**
- * Load environment variables.
- */
-$dotenv = Dotenv\Dotenv::createImmutable($app_root . '/../', '.env');
-$dotenv->load();
-
-/**
  * Enable improved debugging in the development environment.
  */
 if ($_SERVER['APP_ENV'] === 'development') {
