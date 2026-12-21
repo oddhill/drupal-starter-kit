@@ -71,7 +71,9 @@ export default defineConfig({
   /* Run your local dev server before starting the tests */
   webServer: {
     command: 'vendor/bin/drush serve',
-    url: 'http://127.0.0.1:8888',
+    // Wait on a route that always exists, so a broken front page shows up as
+    // a failing test instead of a webServer timeout.
+    url: 'http://127.0.0.1:8888/user/login',
     reuseExistingServer: !process.env.CI,
   },
 });
