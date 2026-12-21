@@ -11,7 +11,7 @@
     "test:dev": "playwright test --ui"
   },
   "devDependencies": {
-    "@playwright/test": "^1.55.0",
-    "@types/node": "^20.19.11"
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^20.19.43"
   }
 }
